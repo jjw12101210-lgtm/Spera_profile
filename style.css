@@ -1,0 +1,331 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, 'Noto Sans KR', sans-serif;
+  background-color: #0d0d12;
+  color: #ffffff;
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.main-header {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 20% 20%, rgba(138, 43, 226, 0.35), transparent 30%),
+    linear-gradient(135deg, #08080d 0%, #17172a 55%, #08080d 100%);
+}
+
+.navbar {
+  width: 100%;
+  padding: 22px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid rgba(255,255,255,0.12);
+  position: sticky;
+  top: 0;
+  background-color: rgba(8, 8, 13, 0.9);
+  backdrop-filter: blur(10px);
+  z-index: 10;
+}
+
+.logo {
+  font-weight: 800;
+  color: #b77cff;
+  letter-spacing: 2px;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 24px;
+}
+
+.navbar a {
+  color: #dddddd;
+  font-size: 14px;
+}
+
+.navbar a:hover {
+  color: #b77cff;
+}
+
+.hero {
+  padding: 150px 8% 80px;
+}
+
+.sub-title {
+  color: #b77cff;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.hero h1 {
+  font-size: 74px;
+  line-height: 1.05;
+  margin-bottom: 24px;
+}
+
+.hero h1 span {
+  color: #b77cff;
+}
+
+.hero-text {
+  max-width: 640px;
+  color: #cccccc;
+  font-size: 18px;
+  margin-bottom: 34px;
+}
+
+.hero-btn {
+  display: inline-block;
+  background-color: #b77cff;
+  color: #111111;
+  padding: 13px 28px;
+  border-radius: 40px;
+  font-weight: 800;
+}
+
+.section {
+  padding: 85px 8%;
+  background-color: #ffffff;
+  color: #111111;
+}
+
+.section.dark {
+  background-color: #0d0d12;
+  color: #ffffff;
+}
+
+.section-title {
+  margin-bottom: 36px;
+}
+
+.section-title h2 {
+  font-size: 38px;
+  margin-bottom: 8px;
+}
+
+.section-title p {
+  color: #777777;
+}
+
+.dark .section-title p {
+  color: #bbbbbb;
+}
+
+.profile-layout {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 28px;
+  align-items: start;
+}
+
+.profile-card {
+  background-color: #11111c;
+  color: white;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,0.08);
+  text-align: center;
+  box-shadow: 0 14px 30px rgba(0,0,0,0.18);
+}
+
+.player-image {
+  height: 260px;
+  background:
+    linear-gradient(135deg, rgba(183,124,255,0.8), rgba(0,0,0,0.8)),
+    url('https://dummyimage.com/600x600/11111c/ffffff&text=Spera');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: end;
+  justify-content: center;
+  padding-bottom: 20px;
+}
+
+.player-image span {
+  font-size: 36px;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+.profile-card h3 {
+  margin-top: 22px;
+  font-size: 28px;
+}
+
+.profile-card p {
+  color: #bbbbbb;
+  margin: 6px 0 24px;
+}
+
+.profile-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 18px;
+  overflow: hidden;
+  background-color: #f5f5f8;
+  box-shadow: 0 14px 30px rgba(0,0,0,0.08);
+}
+
+.profile-table th,
+.profile-table td {
+  padding: 17px;
+  border-bottom: 1px solid #dddddd;
+  text-align: left;
+}
+
+.profile-table th {
+  width: 150px;
+  background-color: #111111;
+  color: #ffffff;
+}
+
+.team-list {
+  display: grid;
+  gap: 14px;
+}
+
+.team-item {
+  background-color: #17172a;
+  padding: 18px 22px;
+  border-radius: 14px;
+  border: 1px solid rgba(255,255,255,0.08);
+  display: flex;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.team-item strong {
+  color: #ffffff;
+}
+
+.team-item span {
+  color: #cfcfcf;
+}
+
+.team-item.highlight {
+  border-color: #b77cff;
+  background-color: rgba(183, 124, 255, 0.12);
+}
+
+.career-text {
+  margin-top: 34px;
+  background-color: #17172a;
+  padding: 26px;
+  border-radius: 18px;
+}
+
+.career-text h3 {
+  color: #b77cff;
+  margin-bottom: 12px;
+}
+
+.career-text p {
+  color: #dddddd;
+  margin-bottom: 12px;
+}
+
+.achievement {
+  background: linear-gradient(135deg, #ffffff, #f1e8ff);
+}
+
+.winner-box {
+  border-radius: 20px;
+  padding: 34px;
+  background-color: #111111;
+  color: #ffffff;
+  border-top: 8px solid #ffd700;
+  box-shadow: 0 16px 34px rgba(0,0,0,0.18);
+}
+
+.winner-box .game-name {
+  color: #ffd700;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.winner-box h3 {
+  font-size: 28px;
+  margin-bottom: 12px;
+}
+
+.trivia-box {
+  background-color: #17172a;
+  padding: 28px;
+  border-radius: 18px;
+  border: 1px solid rgba(255,255,255,0.08);
+}
+
+.trivia-box ul {
+  padding-left: 22px;
+}
+
+.trivia-box li {
+  margin-bottom: 12px;
+  color: #dddddd;
+}
+
+.social {
+  margin-top: 28px;
+  display: flex;
+  gap: 14px;
+}
+
+.social a {
+  padding: 12px 20px;
+  border-radius: 30px;
+  background-color: #b77cff;
+  color: #111111;
+  font-weight: 800;
+}
+
+footer {
+  background-color: #050508;
+  color: #999999;
+  text-align: center;
+  padding: 24px;
+  font-size: 14px;
+}
+
+@media (max-width: 800px) {
+  .navbar {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .navbar ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+  }
+
+  .hero {
+    padding-top: 110px;
+  }
+
+  .hero h1 {
+    font-size: 48px;
+  }
+
+  .profile-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .team-item {
+    flex-direction: column;
+  }
+}
